@@ -1,0 +1,105 @@
+#planICC {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    width: 100%;
+    max-width: 1120px;
+    margin: 1.5rem auto;
+    color: #26364a;
+}
+
+#planICC h2 {
+    margin: 0 0 0.75rem;
+    color: #1f3f68;
+    font-size: clamp(1.25rem, 2.5vw, 2rem);
+    text-align: center;
+}
+
+#planICC .bloque {
+    display: grid;
+    grid-template-columns: 78px repeat(5, minmax(150px, 1fr));
+    gap: 0.5rem;
+    align-items: stretch;
+}
+
+#planICC .bloque-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 82px;
+    color: #1767a7;
+    font-size: clamp(2rem, 4vw, 3.25rem);
+    font-weight: 800;
+}
+
+#planICC .bloque-asignatura {
+    display: grid;
+    grid-template-rows: 38px 44px;
+    min-width: 0;
+    min-height: 82px;
+    overflow: hidden;
+    border: 1px solid #aeb4ba;
+    border-radius: 5px;
+    background: #eceff1;
+    box-shadow: 0 1px 2px rgb(29 47 64 / 10%);
+}
+
+#planICC .bloque-asignatura-cod {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 0.25rem 0.5rem;
+    background: #1f4f8d;
+    color: #fff;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    text-align: center;
+}
+
+#planICC .bloque-asignatura-nom {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.35rem 0.5rem;
+    color: #26364a;
+    font-size: 0.82rem;
+    font-weight: 700;
+    line-height: 1.12;
+    text-align: center;
+}
+
+@media (max-width: 1024px) {
+    #planICC .bloque {
+        grid-template-columns: 64px repeat(5, minmax(130px, 1fr));
+        overflow-x: auto;
+        padding-bottom: 0.35rem;
+    }
+
+    #planICC .bloque-title {
+        position: sticky;
+        left: 0;
+        z-index: 1;
+        background: #fff;
+    }
+}
+
+@media (max-width: 700px) {
+    #planICC {
+        gap: 0.75rem;
+    }
+
+    #planICC .bloque {
+        grid-template-columns: 48px repeat(5, 140px);
+        gap: 0.35rem;
+    }
+
+    #planICC .bloque-asignatura {
+        grid-template-rows: 36px 48px;
+    }
+
+    #planICC .bloque-asignatura-nom {
+        font-size: 0.78rem;
+    }
+}
